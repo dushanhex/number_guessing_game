@@ -4,7 +4,7 @@ def guessing_game():
     number = random.randint(1,100)
     attempts = 0
 
-    print("=== Guess the Number from 1 to 100 ===")
+    print("=== Please Guess the Number from 1 to 100 ===")
 
     while True:
         guess = int(input("Enter your guess: "))
