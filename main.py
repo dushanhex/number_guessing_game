@@ -15,7 +15,7 @@ def guessing_game():
         elif guess > number:
             print("Too high! Try again.")
         else:
-            print(f"Correct! You got it in {attempts} attempts!")
+            print(f"Correct! You got it in {attempts} attempts! Congratulations")
             break
 
 guessing_game()
